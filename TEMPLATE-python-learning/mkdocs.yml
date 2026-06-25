@@ -1,0 +1,17 @@
+site_name: photon-tools   # TODO (Step 17): Update to your package name if you changed it
+site_description: A photonics utility package
+repo_url: https://github.com/TODO_YOUR_USERNAME/TODO_YOUR_REPO   # TODO (Step 17): Update
+
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+
+nav:
+  - Home: index.md
+  - API Reference: api.md
