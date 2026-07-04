@@ -26,17 +26,17 @@ def wavelength_to_frequency(wavelength_nm: float) -> float:
 
 
 def wavelength_to_energy_eV(wavelength_nm: float) -> float:
-    """TODO (Step 10): Write a one-line summary, then fill in Args, Returns, and Example.
+    """Convert a wavelength in nanometres to photon energy in electron-volts.
 
     Args:
-        wavelength_nm: TODO — describe the parameter and its units.
+        wavelength_nm: Wavelength in nanometres (nm).
 
     Returns:
-        TODO — describe the return value and its units.
+        Photon energy in electron-volts (eV).
 
     Example:
         >>> wavelength_to_energy_eV(633)
-        ???
+        1.96
     """
     wavelength_m = wavelength_nm * 1e-9
     energy_J = (_PLANCK_CONSTANT * _SPEED_OF_LIGHT) / wavelength_m
@@ -67,37 +67,39 @@ def mW_to_dBm(power_mW: float) -> float:
 
 
 def dBm_to_mW(power_dBm: float) -> float:
-    """TODO (Step 10): Write a one-line summary, then fill in Args, Returns, and Example.
+    """Convert optical power from dBm to milliwatts.
 
     Args:
-        power_dBm: TODO — describe the parameter and its units.
+        power_dBm: Optical power in dBm (decibels relative to 1 mW).
 
     Returns:
-        TODO — describe the return value and its units.
+        Power in milliwatts (mW).
 
     Example:
         >>> dBm_to_mW(0.0)
-        ???
+        1.0
+        >>> dBm_to_mW(10.0)
+        10.0
     """
     return 10.0 ** (power_dBm / 10.0)
 
 
 def snr_db(signal_power: float, noise_power: float) -> float:
-    """TODO (Step 10): Write a one-line summary, then fill in all sections below.
+    """Calculate the signal-to-noise ratio in decibels.
 
     Args:
-        signal_power: TODO
-        noise_power: TODO — note any constraints on this value.
+        signal_power: Signal power in any consistent linear unit (e.g. mW).
+        noise_power: Noise power in the same unit. Must be positive.
 
     Returns:
-        TODO — include units in your description.
+        Signal-to-noise ratio in decibels (dB).
 
     Raises:
-        ValueError: TODO — when is this raised?
+        ValueError: If noise_power is zero or negative.
 
     Example:
         >>> snr_db(100, 1)
-        ???
+        20.0
     """
     if noise_power <= 0:
         raise ValueError(f"Noise power must be positive, got {noise_power}")
@@ -105,13 +107,14 @@ def snr_db(signal_power: float, noise_power: float) -> float:
 
 
 def optical_power_with_units(power_mW: float):
-    """TODO (Step 10): Write a one-line summary, then fill in all sections below.
+    """Wrap an optical power value in a pint Quantity with milliwatt units.
 
     Args:
-        power_mW: TODO
+        power_mW: Optical power in milliwatts (mW).
 
     Returns:
-        TODO — hint: this returns a pint Quantity object, not a plain float.
+        A pint Quantity representing the power in milliwatts,
+        enabling unit-aware arithmetic and conversions.
 
     Example:
         >>> optical_power_with_units(5.0)
