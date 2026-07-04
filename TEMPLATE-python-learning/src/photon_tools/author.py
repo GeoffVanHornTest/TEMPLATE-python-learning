@@ -1,6 +1,6 @@
 # TODO (Step 6): Replace the values below with your own name and favourite instrument.
-AUTHOR_NAME = "Your Name"
-FAVORITE_INSTRUMENT = "Your Favourite Instrument"
+AUTHOR_NAME = "Geoff Van Horn"
+FAVORITE_INSTRUMENT = "Spectrometer"
 
 
 def identify() -> str:
