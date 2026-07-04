@@ -15,9 +15,9 @@ name = "photon-tools"
 version = "0.1.0"                     # Step 21: update for each release
                                       # Step 24: delete this line
 # dynamic = ["version"]               # Step 24: uncomment this line
-description = "TODO: Write a one-line description of your package"   # Step 9
+description = "A collection of optics utility functions"   # Step 9
 authors = [
-    { name = "TODO: Your Name", email = "TODO: your.email@example.com" },  # Step 9
+    { name = "Geoff Van Horn", email = "geoffrey@g2voptics.com" },  # Step 9
 ]
 readme = "README.md"
 requires-python = ">=3.10"
