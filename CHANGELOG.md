@@ -7,11 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-<!-- TODO (Step 20): Move entries from Unreleased to a versioned section when you create a release -->
-
-## [0.1.0] - YYYY-MM-DD
-
-<!-- TODO (Step 20): Replace YYYY-MM-DD with today's date and fill in what was added -->
+## [0.1.0] - 2026-07-09
 
 ### Added
-- Initial package structure
+- Initial package structure with optics utility functions
+- Google-style docstrings on all public functions
+- Unit tests with pytest
+- GitHub Actions CI workflow
+- MkDocs documentation site

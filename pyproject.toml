@@ -1,20 +1,18 @@
 [build-system]
-requires = ["hatchling"]              # Step 24: change to ["hatchling", "hatch-vcs"]
+requires = ["hatchling", "hatch-vcs"]            # Step 24: change to ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
 
-# ── Step 24: Uncomment this block when switching to hatch-vcs ───────────────
-# [tool.hatch.version]
-# source = "vcs"
-# ────────────────────────────────────────────────────────────────────────────
+[tool.hatch.version]
+source = "vcs"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/photon_tools"]
 
 [project]
 name = "photon-tools"
-version = "0.1.0"                     # Step 21: update for each release
+#version = "0.1.0"                     # Step 21: update for each release
                                       # Step 24: delete this line
-# dynamic = ["version"]               # Step 24: uncomment this line
+dynamic = ["version"]               # Step 24: uncomment this line
 description = "A collection of optics utility functions"   # Step 9
 authors = [
     { name = "Geoff Van Horn", email = "geoffrey@g2voptics.com" },  # Step 9
