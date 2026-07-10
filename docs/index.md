@@ -1,6 +1,6 @@
 # photon-tools
 
-<!-- TODO (Step 17): Replace this with a short description of your package -->
+
 
 `photon-tools` is a Python utility library for common photonics and optical calculations.
 
@@ -14,7 +14,8 @@
 ## Installation
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/YOUR_REPO.git@v0.1.0
+pip install git+https://github.com/GeoffVanHornTest/TEMPLATE-python-learning.git@v0.1.0
+
 ```
 
 ## Quick Start

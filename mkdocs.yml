@@ -1,6 +1,6 @@
-site_name: photon-tools   # TODO (Step 17): Update to your package name if you changed it
+site_name: photon-tools
 site_description: A photonics utility package
-repo_url: https://github.com/TODO_YOUR_USERNAME/TODO_YOUR_REPO   # TODO (Step 17): Update
+repo_url: https://github.com/GeoffVanHornTest/TEMPLATE-python-learning
 
 theme:
   name: material
